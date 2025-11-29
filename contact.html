@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - ÉCLAT BOUTIQUE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="crown-icon"></div>
+                <div class="logo-text">
+                    <h1>ÉCLAT BOUTIQUE</h1>
+                    <p class="tagline">LUXURY COLLECTION</p>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="shop.html">Boutique</a></li>
+                <li><a href="reviews.html">Avis</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="login.html">Connexion</a></li>
+                <li><a href="cart.html" class="cart-link">Panier <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <h1 class="page-title">Contactez-nous</h1>
+            
+            <div class="contact-layout">
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2>Envoyez-nous un message</h2>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Sujet *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="question">Question produit</option>
+                                <option value="order">Commande</option>
+                                <option value="return">Retour/Échange</option>
+                                <option value="other">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Informations de contact</h2>
+                    
+                    <div class="info-item">
+                        <div class="info-icon" style="font-size: 2rem; color: var(--or-rose);">✉</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contact@eclatboutique.ma</p>
+                            <p>support@eclatboutique.fr</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon" style="font-size: 2rem; color: var(--or-rose);">✆</div>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <p>✆ 0626-886772</p>
+                            <p>Lun-Ven: 9h-18h</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon" style="font-size: 2rem; color: var(--or-rose);">◉</div>
+                        <div>
+                            <h3>Adresse</h3>
+                            <p>Maroc 🇲🇦</p>
+                            <p><span style="color: var(--or-rose); margin-right: 8px;">→</span>Livraison partout au Maroc</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon" style="font-size: 2rem; color: var(--or-rose);">◐</div>
+                        <div>
+                            <h3>Horaires</h3>
+                            <p>Lundi - Vendredi: 9h - 18h</p>
+                            <p>Samedi: 10h - 17h</p>
+                            <p>Dimanche: Fermé</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h3>Suivez-nous</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon" style="font-size: 1.2rem;">f</a>
+                            <a href="#" class="social-icon" style="font-size: 1.2rem;">in</a>
+                            <a href="#" class="social-icon" style="font-size: 1.2rem;">@</a>
+                            <a href="#" class="social-icon" style="font-size: 1.2rem;">in</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map (Optional) -->
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <p style="color: var(--brun-clair);"><span style="color: var(--or-rose); margin-right: 8px;">◉</span>Carte interactive (intégration Google Maps possible)</p>
+                    <p>123 Avenue des Champs-Élysées, 75008 Paris</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ÉCLAT BOUTIQUE</h3>
+                    <p class="tagline">LUXURY COLLECTION</p>
+                    <p>Votre destination pour les accessoires de luxe</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Retours</a></li>
+                        <li><a href="#">CGV</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@eclatboutique.ma</p>
+                    <p><span style="margin-right: 8px; color: var(--or-rose);">✆</span>Tél: 0626-886772</p>
+                    <p style="margin-top: 10px;"><span style="margin-right: 8px; color: var(--or-rose);">→</span>Livraison partout au Maroc</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ÉCLAT BOUTIQUE. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

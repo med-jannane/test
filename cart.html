@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier - ÉCLAT BOUTIQUE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="crown-icon"></div>
+                <div class="logo-text">
+                    <h1>ÉCLAT BOUTIQUE</h1>
+                    <p class="tagline">LUXURY COLLECTION</p>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="shop.html">Boutique</a></li>
+                <li><a href="reviews.html">Avis</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Connexion</a></li>
+                <li><a href="cart.html" class="active cart-link">Panier <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <h1 class="page-title">Mon Panier</h1>
+
+            <div class="cart-layout">
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <div class="cart-empty" id="cart-empty">
+                        <div class="empty-cart-icon" style="font-size: 4rem; color: var(--or-rose); font-weight: 300; margin-bottom: 20px;">○</div>
+                        <h2>Votre panier est vide</h2>
+                        <p>Découvrez notre collection et ajoutez des produits à votre panier</p>
+                        <a href="shop.html" class="btn-primary">Explorer la boutique</a>
+                    </div>
+
+                    <div class="cart-items-list" id="cart-items-list" style="display: none;">
+                        <!-- Cart items will be dynamically added here -->
+                    </div>
+                </div>
+
+                <!-- Cart Summary -->
+                <div class="cart-summary" id="cart-summary" style="display: none;">
+                    <h3>Résumé de la commande</h3>
+                    
+                    <div class="summary-row">
+                        <span>Sous-total</span>
+                        <span id="subtotal">0 MAD</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Livraison</span>
+                        <span id="shipping">Gratuite</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="total">0 MAD</span>
+                    </div>
+
+                    <button class="btn-primary btn-checkout" id="checkout-btn">Commander</button>
+                    
+                    <div class="cart-features">
+                        <div class="feature-item">
+                            <span style="color: var(--or-rose);">◉</span>
+                            <span>Paiement sécurisé</span>
+                        </div>
+                        <div class="feature-item">
+                            <span style="color: var(--or-rose);">→</span>
+                            <span>Livraison gratuite dès 200 MAD</span>
+                        </div>
+                        <div class="feature-item">
+                            <span style="color: var(--or-rose);">↻</span>
+                            <span>Retours gratuits</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ÉCLAT BOUTIQUE</h3>
+                    <p class="tagline">LUXURY COLLECTION</p>
+                    <p>Votre destination pour les accessoires de luxe</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Retours</a></li>
+                        <li><a href="#">CGV</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@eclatboutique.ma</p>
+                    <p><span style="margin-right: 8px; color: var(--or-rose);">✆</span>Tél: 0626-886772</p>
+                    <p style="margin-top: 10px;"><span style="margin-right: 8px; color: var(--or-rose);">→</span>Livraison partout au Maroc</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ÉCLAT BOUTIQUE. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

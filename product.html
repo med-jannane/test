@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails Produit - ÉCLAT BOUTIQUE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="crown-icon"></div>
+                <div class="logo-text">
+                    <h1>ÉCLAT BOUTIQUE</h1>
+                    <p class="tagline">LUXURY COLLECTION</p>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="shop.html">Boutique</a></li>
+                <li><a href="reviews.html">Avis</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Connexion</a></li>
+                <li><a href="cart.html" class="cart-link">Panier <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Details -->
+    <section class="product-detail-section">
+        <div class="container">
+            <div class="product-detail-layout">
+                <!-- Product Image -->
+                <div class="product-image-large">
+                    <img id="main-product-image" src="img/443123_AAET8_1000_001_100_0013_Light.avif" alt="Produit">
+                    <div class="product-thumbnails">
+                        <img src="img/443123_AAET8_1000_001_100_0013_Light.avif" alt="Vue 1" class="thumbnail active">
+                        <img src="img/456116_AAE5E_1069_001_100_0000_Light.avif" alt="Vue 2" class="thumbnail">
+                        <img src="img/854696_AAFV2_1154_001_100_0008_Light.webp" alt="Vue 3" class="thumbnail">
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-detail-info">
+                    <h1 id="product-title">Sac à Main GG Noir Classique</h1>
+                    <p class="product-detail-price" id="product-price">120 MAD</p>
+                    <p class="product-detail-description" id="product-description">
+                        Découvrez notre sac à main premium, alliant élégance et fonctionnalité. 
+                        Fabriqué avec des matériaux de première qualité, ce sac est le compagnon 
+                        idéal pour toutes vos occasions. Design intemporel et finitions soignées 
+                        pour un style luxueux au quotidien.
+                    </p>
+
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Couleur:</label>
+                            <div class="color-selector">
+                                <span class="color-option selected" data-color="or" style="background: #C19A6B;" title="Or Rose"></span>
+                                <span class="color-option" data-color="marron" style="background: #A67C52;" title="Marron"></span>
+                                <span class="color-option" data-color="noir" style="background: #000000;" title="Noir"></span>
+                            </div>
+                        </div>
+
+                        <div class="option-group">
+                            <label>Quantité:</label>
+                            <div class="quantity-selector">
+                                <button class="qty-btn" id="qty-minus">-</button>
+                                <input type="number" id="quantity" value="1" min="1" max="10">
+                                <button class="qty-btn" id="qty-plus">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="btn-primary btn-add-cart" id="add-to-cart">Ajouter au panier</button>
+                        <button class="btn-secondary">Ajouter aux favoris</button>
+                    </div>
+
+                    <div class="product-features">
+                        <div class="feature-item">
+                            <span class="feature-icon" style="font-size: 1.5rem; color: var(--or-rose);">→</span>
+                            <div>
+                                <strong>Livraison gratuite</strong>
+                                <p>À partir de 200 MAD d'achat</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon" style="font-size: 1.5rem; color: var(--or-rose);">↻</span>
+                            <div>
+                                <strong>Retours gratuits</strong>
+                                <p>Sous 30 jours</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon" style="font-size: 1.5rem; color: var(--or-rose);">◉</span>
+                            <div>
+                                <strong>Paiement sécurisé</strong>
+                                <p>100% sécurisé</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Details Tabs -->
+            <div class="product-tabs">
+                <button class="tab-btn active" data-tab="description">Description</button>
+                <button class="tab-btn" data-tab="specifications">Spécifications</button>
+                <button class="tab-btn" data-tab="reviews">Avis</button>
+            </div>
+
+            <div class="tab-content">
+                <div class="tab-panel active" id="description">
+                    <h3>Description détaillée</h3>
+                    <p>
+                        Ce sac à main premium est le fruit d'un savoir-faire artisanal exceptionnel. 
+                        Chaque détail a été pensé pour vous offrir une expérience d'utilisation optimale. 
+                        Les matériaux sélectionnés garantissent une durabilité exceptionnelle tout en 
+                        conservant un aspect luxueux au fil du temps.
+                    </p>
+                    <p>
+                        L'intérieur spacieux et bien organisé vous permet de transporter tous vos 
+                        essentiels en toute élégance. Les finitions soignées et l'attention portée 
+                        aux détails font de ce sac un véritable accessoire de luxe.
+                    </p>
+                </div>
+
+                <div class="tab-panel" id="specifications">
+                    <h3>Spécifications</h3>
+                    <ul class="specs-list">
+                        <li><strong>Matériau:</strong> Cuir véritable</li>
+                        <li><strong>Dimensions:</strong> 35 x 28 x 12 cm</li>
+                        <li><strong>Poids:</strong> 850g</li>
+                        <li><strong>Fermeture:</strong> Fermoir magnétique</li>
+                        <li><strong>Compartiments:</strong> 3 compartiments principaux</li>
+                        <li><strong>Garantie:</strong> 2 ans</li>
+                    </ul>
+                </div>
+
+                <div class="tab-panel" id="reviews">
+                    <h3>Avis clients</h3>
+                    <div class="review-item">
+                        <div class="review-header">
+                            <strong>Marie L.</strong>
+                            <div class="review-stars" style="color: var(--or-rose); letter-spacing: 3px;">✦✦✦✦✦</div>
+                        </div>
+                        <p>"Un sac magnifique, la qualité est au rendez-vous. Je recommande vivement!"</p>
+                    </div>
+                    <div class="review-item">
+                        <div class="review-header">
+                            <strong>Sophie M.</strong>
+                            <div class="review-stars" style="color: var(--or-rose); letter-spacing: 3px;">✦✦✦✦✦</div>
+                        </div>
+                        <p>"Parfait pour le quotidien, très pratique et élégant. Service client excellent."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Produits similaires</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x300/F7F0E8/3A2E2A?text=Produit+1" alt="Produit">
+                        <div class="product-overlay">
+                            <a href="product.html?id=1" class="btn-secondary">Voir détails</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Portefeuille GG Noir Édition Luxe</h3>
+                        <p class="product-price">130 MAD</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="img/854696_AAFV2_1154_001_100_0008_Light.webp" alt="Lunettes de Soleil">
+                        <div class="product-overlay">
+                            <a href="product.html?id=3" class="btn-secondary">Voir détails</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lunettes de Soleil Chic – Monture Dorée</h3>
+                        <p class="product-price">140 MAD</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="img/100410-3__55764.jpg" alt="Foulard Coloré">
+                        <div class="product-overlay">
+                            <a href="product.html?id=4" class="btn-secondary">Voir détails</a>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Foulard Coloré Haute Couture</h3>
+                        <p class="product-price">150 MAD</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ÉCLAT BOUTIQUE</h3>
+                    <p class="tagline">LUXURY COLLECTION</p>
+                    <p>Votre destination pour les accessoires de luxe</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Retours</a></li>
+                        <li><a href="#">CGV</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@eclatboutique.ma</p>
+                    <p><span style="margin-right: 8px; color: var(--or-rose);">✆</span>Tél: 0626-886772</p>
+                    <p style="margin-top: 10px;"><span style="margin-right: 8px; color: var(--or-rose);">→</span>Livraison partout au Maroc</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ÉCLAT BOUTIQUE. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

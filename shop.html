@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique - ÉCLAT BOUTIQUE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="crown-icon"></div>
+                <div class="logo-text">
+                    <h1>ÉCLAT BOUTIQUE</h1>
+                    <p class="tagline">LUXURY COLLECTION</p>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="shop.html" class="active">Boutique</a></li>
+                <li><a href="reviews.html">Avis</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Connexion</a></li>
+                <li><a href="cart.html" class="cart-link">Panier <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Shop Header -->
+    <section class="shop-header">
+        <div class="container">
+            <h1>Notre Collection</h1>
+            <p>Découvrez nos accessoires de luxe</p>
+        </div>
+    </section>
+
+    <!-- Filters & Products -->
+    <section class="shop-section">
+        <div class="container">
+            <div class="shop-layout">
+                <!-- Sidebar Filters -->
+                <aside class="filters-sidebar">
+                    <h3>Filtres</h3>
+                    
+                    <div class="filter-group">
+                        <h4>Catégorie</h4>
+                        <label><input type="checkbox" value="sacs"> <span style="color: var(--or-rose); margin-right: 8px;">◊</span>Sacs & Mini-sacs</label>
+                        <label><input type="checkbox" value="bijoux"> <span style="color: var(--or-rose); margin-right: 8px;">◆</span>Bijoux</label>
+                        <label><input type="checkbox" value="lunettes"> <span style="color: var(--or-rose); margin-right: 8px;">◈</span>Lunettes de soleil</label>
+                        <label><input type="checkbox" value="montres"> <span style="color: var(--or-rose); margin-right: 8px;">◉</span>Montres élégantes</label>
+                        <label><input type="checkbox" value="portefeuilles"> <span style="color: var(--or-rose); margin-right: 8px;">◐</span>Portefeuilles</label>
+                        <label><input type="checkbox" value="cheveux"> <span style="color: var(--or-rose); margin-right: 8px;">◑</span>Accessoires cheveux</label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Prix</h4>
+                        <label><input type="checkbox" value="0-100"> Moins de 100 MAD</label>
+                        <label><input type="checkbox" value="100-120"> 100 MAD - 120 MAD</label>
+                        <label><input type="checkbox" value="120-150"> 120 MAD - 150 MAD</label>
+                        <label><input type="checkbox" value="70"> Promotions (70 MAD)</label>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Couleur</h4>
+                        <div class="color-filters">
+                            <span class="color-option" data-color="or" style="background: #C19A6B;"></span>
+                            <span class="color-option" data-color="marron" style="background: #A67C52;"></span>
+                            <span class="color-option" data-color="noir" style="background: #000000;"></span>
+                            <span class="color-option" data-color="beige" style="background: #F7F0E8;"></span>
+                        </div>
+                    </div>
+
+                    <button class="btn-filter-reset">Réinitialiser</button>
+                </aside>
+
+                <!-- Products Grid -->
+                <div class="products-section">
+                    <div class="search-container" style="margin-bottom: 30px;">
+                        <input type="text" id="search-bar" class="search-bar" placeholder="Rechercher un produit...">
+                        <span class="search-icon" style="font-size: 1.2rem; color: var(--brun-clair);">○</span>
+                    </div>
+                    <div class="products-header">
+                        <p class="products-count">12 produits</p>
+                        <select class="sort-select">
+                            <option>Trier par</option>
+                            <option>Prix croissant</option>
+                            <option>Prix décroissant</option>
+                            <option>Nouveautés</option>
+                        </select>
+                    </div>
+
+                    <div class="products-grid">
+                        <div class="product-card" data-category="sacs" data-price="120">
+                            <div class="product-image">
+                                <img src="img/443123_AAET8_1000_001_100_0013_Light.avif" alt="Sac à Main Premium">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=1" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Sac à Main GG Noir Classique</h3>
+                                <p class="product-price">120 MAD</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="portefeuilles" data-price="130">
+                            <div class="product-image">
+                                <img src="img/456116_AAE5E_1069_001_100_0000_Light.avif" alt="Portefeuille GG Noir">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=2" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Portefeuille GG Noir Édition Luxe</h3>
+                                <p class="product-price">130 MAD</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="lunettes" data-price="140">
+                            <div class="product-image">
+                                <img src="img/854696_AAFV2_1154_001_100_0008_Light.webp" alt="Lunettes de Soleil">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=3" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Lunettes de Soleil Chic – Monture Dorée</h3>
+                                <p class="product-price">140 MAD</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="sacs" data-price="150">
+                            <div class="product-image">
+                                <img src="img/100410-3__55764.jpg" alt="Foulard Coloré">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=4" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Foulard Coloré Haute Couture</h3>
+                                <p class="product-price">150 MAD</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="portefeuilles" data-price="70">
+                            <div class="product-badge">PROMO</div>
+                            <div class="product-image">
+                                <img src="img/louis-vuitton-portefeuille-clemence--M60742_PM2_Front view.webp" alt="Mini-Portefeuille LV">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=5" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Mini-Portefeuille LV Marron</h3>
+                                <p class="product-price">
+                                    <span class="old-price">120 MAD</span>
+                                    <span>70 MAD</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="portefeuilles" data-price="70">
+                            <div class="product-badge">PROMO</div>
+                            <div class="product-image">
+                                <img src="img/second-hand-gucci-zumi-posillipo-black-leather-woman-wallet-573612-533308.webp" alt="Portefeuille GG Noir">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=6" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Portefeuille GG Noir – Collection Premium</h3>
+                                <p class="product-price">
+                                    <span class="old-price">130 MAD</span>
+                                    <span>70 MAD</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="sacs" data-price="100">
+                            <div class="product-image">
+                                <img src="img/09a05489a157511c38f47d1c705403d1.jpg" alt="Châle Satin">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=7" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Châle Satin Imprimé Luxe</h3>
+                                <p class="product-price">100 MAD</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="sacs" data-price="110">
+                            <div class="product-image">
+                                <img src="img/50b3b21c010ed93f6a791bc450e0e57d.jpg" alt="Écharpe Soie">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=8" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Écharpe Soie Premium – Bleu Royal</h3>
+                                <p class="product-price">110 MAD</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="sacs" data-price="105">
+                            <div class="product-image">
+                                <img src="img/foulards-louis-vuitton-soie-gris.jpg" alt="Foulard Soie">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=9" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Foulard Soie Élégance Grise</h3>
+                                <p class="product-price">105 MAD</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="sacs" data-price="125">
+                            <div class="product-image">
+                                <img src="img/louis-vuitton-chale-monogram-classic--M96988_PM1_Interior view.avif" alt="Châle Rose">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=10" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Châle Rose Pastel Douceur</h3>
+                                <p class="product-price">125 MAD</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="sacs" data-price="135">
+                            <div class="product-image">
+                                <img src="img/louis-vuitton-chale-monogram-shine--M75122_PM1_Interior view.webp" alt="Écharpe Luxe">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=11" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Écharpe Luxe Marron – Collection Shine</h3>
+                                <p class="product-price">135 MAD</p>
+                            </div>
+                        </div>
+
+                        <div class="product-card" data-category="portefeuilles" data-price="145">
+                            <div class="product-image">
+                                <img src="img/images.jpeg" alt="Portefeuille GG">
+                                <div class="product-overlay">
+                                    <a href="product.html?id=12" class="btn-secondary">Voir détails</a>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <h3>Portefeuille GG Classique Noir</h3>
+                                <p class="product-price">145 MAD</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ÉCLAT BOUTIQUE</h3>
+                    <p class="tagline">LUXURY COLLECTION</p>
+                    <p>Votre destination pour les accessoires de luxe</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Retours</a></li>
+                        <li><a href="#">CGV</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@eclatboutique.ma</p>
+                    <p><span style="margin-right: 8px; color: var(--or-rose);">✆</span>Tél: 0626-886772</p>
+                    <p style="margin-top: 10px;"><span style="margin-right: 8px; color: var(--or-rose);">→</span>Livraison partout au Maroc</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ÉCLAT BOUTIQUE. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

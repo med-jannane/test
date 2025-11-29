@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - ÉCLAT BOUTIQUE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="crown-icon"></div>
+                <div class="logo-text">
+                    <h1>ÉCLAT BOUTIQUE</h1>
+                    <p class="tagline">LUXURY COLLECTION</p>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="shop.html">Boutique</a></li>
+                <li><a href="reviews.html">Avis</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Connexion</a></li>
+                <li><a href="cart.html" class="cart-link">Panier <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Register Section -->
+    <section class="auth-section">
+        <div class="auth-container">
+            <h1>Inscription</h1>
+            <p>Créez votre compte pour une expérience personnalisée</p>
+            
+            <form class="auth-form" id="register-form">
+                <div class="form-group">
+                    <label for="firstname">Prénom *</label>
+                    <input type="text" id="firstname" name="firstname" required placeholder="Votre prénom">
+                </div>
+                
+                <div class="form-group">
+                    <label for="lastname">Nom *</label>
+                    <input type="text" id="lastname" name="lastname" required placeholder="Votre nom">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Téléphone</label>
+                    <input type="tel" id="phone" name="phone" placeholder="0626-886772">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Mot de passe *</label>
+                    <input type="password" id="password" name="password" required placeholder="Minimum 8 caractères">
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirm-password">Confirmer le mot de passe *</label>
+                    <input type="password" id="confirm-password" name="confirm-password" required placeholder="Répétez le mot de passe">
+                </div>
+                
+                <div class="form-group">
+                    <label style="display: flex; align-items: start; gap: 10px; cursor: pointer;">
+                        <input type="checkbox" name="terms" required style="width: auto; margin-top: 5px;">
+                        <span>J'accepte les <a href="#" style="color: var(--or-rose);">conditions générales</a> et la <a href="#" style="color: var(--or-rose);">politique de confidentialité</a> *</span>
+                    </label>
+                </div>
+                
+                <div class="form-group">
+                    <label style="display: flex; align-items: start; gap: 10px; cursor: pointer;">
+                        <input type="checkbox" name="newsletter" style="width: auto; margin-top: 5px;">
+                        <span>Je souhaite recevoir la newsletter et les offres exclusives</span>
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn-primary">Créer mon compte</button>
+            </form>
+            
+            <div class="auth-links">
+                <p>Déjà un compte? <a href="login.html">Se connecter</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ÉCLAT BOUTIQUE</h3>
+                    <p class="tagline">LUXURY COLLECTION</p>
+                    <p>Votre destination pour les accessoires de luxe</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="shop.html">Boutique</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Livraison</a></li>
+                        <li><a href="#">Retours</a></li>
+                        <li><a href="#">CGV</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@eclatboutique.ma</p>
+                    <p><span style="margin-right: 8px; color: var(--or-rose);">✆</span>Tél: 0626-886772</p>
+                    <p style="margin-top: 10px;"><span style="margin-right: 8px; color: var(--or-rose);">→</span>Livraison partout au Maroc</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ÉCLAT BOUTIQUE. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

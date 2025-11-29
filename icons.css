@@ -1,0 +1,99 @@
+/* ============================================
+   ÉCLAT BOUTIQUE - Icônes Élégantes
+   ============================================ */
+
+/* Icônes SVG inline pour un style luxueux */
+.icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    stroke-width: 1.5;
+    stroke: currentColor;
+    fill: none;
+    vertical-align: middle;
+}
+
+.icon-crown {
+    width: 24px;
+    height: 24px;
+    stroke: var(--or-rose);
+}
+
+.icon-delivery::before {
+    content: "→";
+    font-size: 1.2em;
+    color: var(--or-rose);
+    font-weight: 300;
+}
+
+.icon-phone::before {
+    content: "✆";
+    font-size: 1em;
+    color: var(--brun-fonce);
+    font-weight: 300;
+}
+
+.icon-email::before {
+    content: "✉";
+    font-size: 1em;
+    color: var(--brun-fonce);
+}
+
+.icon-location::before {
+    content: "◉";
+    font-size: 1em;
+    color: var(--or-rose);
+}
+
+.icon-time::before {
+    content: "◐";
+    font-size: 1em;
+    color: var(--brun-fonce);
+}
+
+.icon-cart::before {
+    content: "○";
+    font-size: 1.5em;
+    color: var(--brun-fonce);
+    font-weight: 300;
+}
+
+.icon-search::before {
+    content: "○";
+    font-size: 1.2em;
+    color: var(--brun-clair);
+    font-weight: 300;
+}
+
+/* Catégories avec icônes élégantes */
+.category-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: var(--or-rose);
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.category-icon.sac::before { content: "◊"; }
+.category-icon.bijoux::before { content: "◆"; }
+.category-icon.lunettes::before { content: "◈"; }
+.category-icon.montre::before { content: "◉"; }
+.category-icon.portefeuille::before { content: "◐"; }
+.category-icon.cheveux::before { content: "◑"; }
+
+/* Stars élégantes */
+.star {
+    color: var(--or-rose);
+    font-size: 1.1em;
+    letter-spacing: 2px;
+}
+
+.star::before {
+    content: "✦";
+}
+
+.star-empty::before {
+    content: "✧";
+    opacity: 0.3;
+}
+
